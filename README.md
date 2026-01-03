@@ -1,10 +1,5 @@
-# Olá, eu sou o Rafael Caliman! 👋
-
-### 👨‍💻 Acadêmico de Sistemas de Informação - UEMG
-Desenvolvedor em formação focado em criar soluções eficientes e aprender novas tecnologias.
-
+# Olá, eu sou o Rafael Caliman!
 ---
-
 ## 🚀 Skills
 Aqui estão as tecnologias que venho estudando e aplicando nos meus projetos:
 
@@ -16,8 +11,7 @@ Aqui estão as tecnologias que venho estudando e aplicando nos meus projetos:
 ![MySQL](https://img.shields.io/badge/MySQL-00000f?style=for-the-badge&logo=mysql&logoColor=white)
 
 ---
-
 ## 📂 Projetos em Destaque
-* **Portfólio Pessoal:** Em desenvolvimento utilizando PHP e Bootstrap.
+* **Crud PHP Com MYSQL:** Desenvolvendo para uma empresa de lanches.
 * **Sistema de Autenticação:** Praticando segurança de dados e organização de pastas.
 
